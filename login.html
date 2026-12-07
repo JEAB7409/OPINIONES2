@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Iniciar sesión</title>
+    <link rel="stylesheet" href="includes/materialize/css/materialize.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <header class="centro">
+        <img class="responsive-img" src="images/Logo.png" alt="La opinión del barrio">
+    </header>
+    <main class="row cuerpo fondo login center-align">
+        <h1>¡HOLA!</h1>
+        <h2>Vamos a iniciar sesión</h2>
+        <form action="bienvenida.html">
+            <div class="input-field">
+                <input type="text" id="usuario" placeholder="fulanito" required>
+                <label for="usuario" class="active">USUARIO</label>
+            </div>
+            <div class="input-field">
+                <input type="email" id="correo" placeholder="ejemplo@gmail.com" required>
+                <label for="correo" class="active">CORREO ELECTRONICO</label>
+            </div>
+            <div class="input-field">
+                <input type="password" id="clave" required>
+                <label for="clave" class="active">CONTRASEÑA</label>
+            </div>
+            <button type="submit" class="adelante">ADELANTE <span><svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span></button>
+        </form>
+    </main>
+    <footer></footer>
+</body>
+</html>
