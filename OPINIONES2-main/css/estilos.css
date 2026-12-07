@@ -1,0 +1,42 @@
+@font-face {
+    font-family: "Rubik Vinyl";
+    src: url("../fonts/RubikVinyl-Regular.ttf") format("truetype");
+    font-display: swap;
+}
+@font-face {
+    font-family: "Tilt Warp";
+    src: url("../fonts/TiltWarp-Regular-VariableFont_XROT_YROT.ttf") format("truetype");
+    font-display: swap;
+}
+html { background: #000; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #020512;
+    color: #fff;
+}
+body, p, span, a, label, li, input, button {
+    font-family: "Tilt Warp", sans-serif;
+}
+h1, h2, h3 {
+    margin: 0;
+    font-family: "Rubik Vinyl", sans-serif;
+    color: #fff;
+    text-shadow: 2px 2px 0 #000, -1px -1px 0 #555;
+}
+header, footer {
+    min-height: 58px;
+    border: 1px solid #0b4a5a;
+    box-sizing: border-box;
+}
+header {
+    display: flex;
+    align-items: center;
+    padding: 6px;
+}
+header img { max-height: 46px; width: auto; }
+.cuerpo { flex: 1; display: flex; flex-wrap: wrap; margin: 0; }
+.fondo { background: url(../images/fondo.jpg) center / cover; }
+.cuerpo .fondo { padding: 30px 10px; }
