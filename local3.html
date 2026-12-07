@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="css/componentes.css">
     <link rel="stylesheet" href="css/buscador.css">
     <link rel="stylesheet" href="css/local3.css">
+    <link rel="stylesheet" href="css/comentarios.css">
 </head>
 <body>
     <header>
@@ -22,6 +23,7 @@
         <aside class="col s12 m2">
             <a class="icono perfil" href="login.html" title="Perfil"></a>
             <a class="icono casa" href="bienvenida.html" title="Inicio"></a>
+            <button type="button" class="icono comentarios" id="btn-comentarios" title="Comentarios" aria-label="Comentarios" aria-expanded="false" aria-controls="comentarios"></button>
         </aside>
         <main class="col s12 m10 fondo local center-align">
             <h1>LOCAL 3</h1>
@@ -29,8 +31,33 @@
                 <p class="col s12 m7">En El Carrito de la Abuela traemos las recetas de toda la vida a la comodidad de tu camino. Nos especializamos en antojos tradicionales preparados al momento, con tortillas hechas a mano, guisados calientitos y el toque de amor que solo una cocina de hogar sabe dar. Ya sea para un desayuno reconfortante o una cena rápida después del trabajo, aquí te atendemos como a parte de la familia.</p>
                 <div class="col s12 m5"><img src="images/local 3.jpg" alt="Local 3"></div>
             </div>
+            <section class="comentarios-wrap" id="comentarios" data-local="local3" hidden>
+                <div class="tarjetas">
+                    <button type="button" class="tarjeta agregar" id="btn-agregar" aria-expanded="false" aria-controls="form-comentario">AGREGAR COMENTARIO</button>
+                </div>
+                <div class="tarjeta formulario" id="form-comentario" hidden>
+                    <h2>TU OPINIÓN</h2>
+                    <form class="form-opinion" action="#comentarios" method="get">
+                        <fieldset class="estrellas">
+                            <legend>Calificación</legend>
+                            <input type="radio" id="estrella5" name="estrellas" value="5"><label for="estrella5" title="5 estrellas"></label>
+                            <input type="radio" id="estrella4" name="estrellas" value="4"><label for="estrella4" title="4 estrellas"></label>
+                            <input type="radio" id="estrella3" name="estrellas" value="3"><label for="estrella3" title="3 estrellas"></label>
+                            <input type="radio" id="estrella2" name="estrellas" value="2"><label for="estrella2" title="2 estrellas"></label>
+                            <input type="radio" id="estrella1" name="estrellas" value="1"><label for="estrella1" title="1 estrella"></label>
+                        </fieldset>
+                        <input type="text" class="browser-default" name="nombre" maxlength="30" placeholder="Tu nombre (opcional)" aria-label="Tu nombre">
+                        <textarea class="browser-default" name="comentario" rows="3" maxlength="300" placeholder="Cuéntanos tu experiencia..." aria-label="Tu comentario"></textarea>
+                        <div class="error" role="alert"></div>
+                        <div class="enviar">
+                            <button type="submit" class="adelante">Publicar <span><img src="images/flecha.svg" alt=""></span></button>
+                        </div>
+                    </form>
+                </div>
+            </section>
         </main>
     </section>
     <footer><span>Derechos Reservados La Opinion Del Barrio  <sup>&copy;</sup></span></footer>
+    <script src="js/comentarios.js"></script>
 </body>
 </html>

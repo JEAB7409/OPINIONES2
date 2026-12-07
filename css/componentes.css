@@ -24,7 +24,17 @@
     border-radius: 20px;
     background: linear-gradient(90deg, #1a0fd0, #4a1fb0);
 }
-.adelante svg { width: 20px; fill: #fff; }
+/* Flecha del botón: es una imagen (images/flecha.svg). El selector es más específico
+   para ganarle a ".local img", que le daría tamaño de foto de local. */
+.adelante span img {
+    display: block;
+    width: 20px;
+    height: auto;
+    max-width: none;
+    margin: 0;
+    aspect-ratio: auto;
+    border-radius: 0;
+}
 .cuerpo aside.col {
     padding: 30px 0;
     border: 1px solid #0b4a5a;
