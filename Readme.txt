@@ -1,3 +1,9 @@
+Equipo:
+Jesus Elias Aguilera 
+Gael Guerrero Reza
+Sergio Yahir Muños
+Jesús Abdel Montellano
+
 Quibo profe, registramos solo 2 usuarios en php con nombre, correo y contraseña
 el primero es:
 "Fulalito / fulanito@gmail.com / Fulanito2026"
