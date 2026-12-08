@@ -1,4 +1,4 @@
-Quibo profe, registramos solo 2 usuarios en php con nobre, correo y contraseña
+Quibo profe, registramos solo 2 usuarios en php con nombre, correo y contraseña
 el primero es:
 "Fulalito / fulanito@gmail.com / Fulanito 2026"
 y el segundo es:
