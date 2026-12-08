@@ -30,3 +30,5 @@
     color: #ccc !important;
     transform: none !important;
 }
+.aviso { margin: 8px 0; color: #ffd37a; text-shadow: 1px 1px 2px #000; }
+.enlace { margin-top: 18px; color: #fff; text-shadow: 1px 1px 2px #000; }

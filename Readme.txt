@@ -1,0 +1,8 @@
+Quibo profe, registramos solo 2 usuarios en php con nobre, correo y contraseña
+el primero es:
+"Fulalito / fulanito@gmail.com / Fulanito 2026"
+y el segundo es:
+JEAB / jeab@gmail.com / Jeab2026
+solo estos 2 usuarios deberian ingresar y en caso de que otro lo intente se mostrara un mensaje de error :D
+
+y este es el enlace al repositorio de github: https://github.com/JEAB7409/OPINIONES2

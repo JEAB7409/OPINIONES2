@@ -1,4 +1,3 @@
-/* ---- Botón de la barra lateral (mismo tamaño que los otros iconos) ---- */
 .icono.comentarios {
     padding: 0;
     border: 0;
@@ -12,11 +11,9 @@
 .icono.comentarios:focus { background-color: transparent; }
 .icono.comentarios:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 8px; }
 
-/* ---- Sección (oculta hasta presionar el botón de la barra) ---- */
 .comentarios-wrap { margin: 30px auto 10px; max-width: 900px; }
 .comentarios-wrap[hidden], .formulario[hidden] { display: none; }
 
-/* ---- Fila de tarjetas ---- */
 .tarjetas {
     display: flex;
     flex-wrap: wrap;
@@ -37,7 +34,6 @@
     border-radius: 14px;
 }
 
-/* Tarjeta "Agregar comentario" */
 .tarjeta.agregar {
     display: flex;
     align-items: flex-start;
@@ -50,10 +46,9 @@
 }
 .tarjeta.agregar:hover,
 .tarjeta.agregar[aria-expanded="true"] { filter: brightness(1.12); }
-.tarjeta.agregar:focus { background: linear-gradient(#6b6c72, #b8bcc6); }   /* Materialize pinta los button de verde al enfocar */
+.tarjeta.agregar:focus { background: linear-gradient(#6b6c72, #b8bcc6); }   
 .tarjeta.agregar:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 
-/* ---- Comentario publicado ---- */
 .comentario .cabecera { display: flex; align-items: center; gap: 10px; }
 .comentario .avatar {
     flex: none;
@@ -77,7 +72,6 @@
 }
 .estrella-fija.on { background-image: url(../images/estrella.svg); }
 
-/* ---- Caja "Tu opinión": misma tarjeta que "Agregar comentario" ---- */
 .tarjeta.formulario {
     max-width: 460px;
     min-height: 0;
@@ -93,7 +87,6 @@
     text-shadow: inherit;
 }
 
-/* 5 estrellas (radios; el HTML va de 5 a 1 para poder iluminar hacia la izquierda) */
 .estrellas {
     position: relative;
     display: flex;
@@ -111,7 +104,7 @@
     height: 38px;
     margin: 0;
     background: url(../images/estrella-vacia.svg) center / contain no-repeat;
-    filter: brightness(1.8);       /* gris más claro para que se vea sobre la tarjeta */
+    filter: brightness(1.8);       
     cursor: pointer;
     transition: transform .1s;
 }
@@ -139,10 +132,10 @@
 .form-opinion input.browser-default::placeholder,
 .form-opinion textarea.browser-default::placeholder { color: rgba(255, 255, 255, .75); }
 .form-opinion textarea.browser-default {
-    height: auto;                  /* Materialize fija height:3rem en todos los textarea */
+    height: auto;                  
     min-height: 68px;
-    resize: none;                  /* el usuario no la puede agrandar a mano */
-    field-sizing: content;         /* crece sola según el texto */
+    resize: none;                  
+    field-sizing: content;         
 }
 .form-opinion .error { min-height: 20px; margin-bottom: 6px; color: #ffe1e1; font-size: .95rem; }
 .form-opinion .enviar { display: flex; justify-content: center; }

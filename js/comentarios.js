@@ -1,10 +1,8 @@
-/* Comentarios por local (se guardan en el navegador con localStorage).
-   Cada página de local tiene su propia lista: data-local="local1", "local2"... */
 (function () {
     var seccion = document.getElementById('comentarios');
-    var btnSeccion = document.getElementById('btn-comentarios');   /* botón de la barra izquierda */
-    var btnAgregar = document.getElementById('btn-agregar');       /* tarjeta "Agregar comentario" */
-    var caja = document.getElementById('form-comentario');         /* tarjeta "Tu opinión" */
+    var btnSeccion = document.getElementById('btn-comentarios');   
+    var btnAgregar = document.getElementById('btn-agregar');       
+    var caja = document.getElementById('form-comentario');         
     if (!seccion || !btnSeccion || !btnAgregar || !caja) return;
 
     var form = caja.querySelector('form');
@@ -46,7 +44,6 @@
         cargar().reverse().forEach(function (c) { tarjetas.appendChild(crearTarjeta(c)); });   /* el más nuevo primero */
     }
 
-    /*Cajita de texto que se ajusta automáticamente*/
     function ajustarAlto() {
         texto.style.height = 'auto';
         texto.style.height = (texto.scrollHeight + texto.offsetHeight - texto.clientHeight) + 'px';
@@ -55,7 +52,6 @@
         texto.addEventListener('input', ajustarAlto);
     }
 
-    /* Botón de comentario: muestra y oculta la sección de comentarios */
     btnSeccion.addEventListener('click', function () {
         var abrir = seccion.hidden;
         seccion.hidden = !abrir;
@@ -63,7 +59,6 @@
         if (abrir) seccion.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
 
-    /* Tarjeta "Agregar comentario": muestra y oculta el formulario */
     btnAgregar.addEventListener('click', function () {
         var abrir = caja.hidden;
         caja.hidden = !abrir;
@@ -71,7 +66,6 @@
         if (abrir) caja.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
 
-    /* Publicar */
     form.addEventListener('submit', function (e) {
         e.preventDefault();
         var marcada = form.querySelector('input[name="estrellas"]:checked');

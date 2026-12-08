@@ -1,3 +1,5 @@
 {
     "liveServer.settings.port": 5501
 }
+
+/*esta mejor correrlo desde el localhost, el liveserver tiene problemas con php... lo aprendimos por las malas*/

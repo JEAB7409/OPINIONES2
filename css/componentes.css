@@ -24,8 +24,7 @@
     border-radius: 20px;
     background: linear-gradient(90deg, #1a0fd0, #4a1fb0);
 }
-/* Flecha del botón: es una imagen (images/flecha.svg). El selector es más específico
-   para ganarle a ".local img", que le daría tamaño de foto de local. */
+
 .adelante span img {
     display: block;
     width: 20px;
