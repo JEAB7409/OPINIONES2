@@ -1,6 +1,6 @@
 Quibo profe, registramos solo 2 usuarios en php con nombre, correo y contraseña
 el primero es:
-"Fulalito / fulanito@gmail.com / Fulanito 2026"
+"Fulalito / fulanito@gmail.com / Fulanito2026"
 y el segundo es:
 JEAB / jeab@gmail.com / Jeab2026
 solo estos 2 usuarios deberian ingresar y en caso de que otro lo intente se mostrara un mensaje de error :D
